@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="360" viewBox="0 0 1000 360" role="img" aria-labelledby="title">
+  <title id="title">w0x7y, self-taught full-stack developer, israel</title>
+  <defs><clipPath id="r"><rect width="1000" height="360" rx="12"/></clipPath></defs>
+  <g clip-path="url(#r)" font-family="Iosevka, 'Iosevka Term', 'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace">
+    <rect width="1000" height="360" fill="#23272e"/>
+    <text x="76" y="190" font-size="120" font-weight="700" fill="#dce2eb">w0x7y</text>
+    <text x="82" y="246" font-size="26" fill="#6b768c">self-taught full-stack developer, israel</text>
+    <!-- Rime accents, full width -->
+    <g transform="translate(0 290)">
+      <rect width="125" height="10" fill="#d98a9c"/>
+      <rect x="125" width="125" height="10" fill="#e8a8cc"/>
+      <rect x="250" width="125" height="10" fill="#e4d098"/>
+      <rect x="375" width="125" height="10" fill="#9ad8ac"/>
+      <rect x="500" width="125" height="10" fill="#7cc4d0"/>
+      <rect x="625" width="125" height="10" fill="#7aa4e4"/>
+      <rect x="750" width="125" height="10" fill="#bb98d6"/>
+      <rect x="875" width="125" height="10" fill="#7987a1"/>
+    </g>
+  </g>
+</svg>

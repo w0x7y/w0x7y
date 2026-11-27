@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/pixel-aquarium.svg" alt="Animated pixel-art aquarium with colorful fish, aquatic plants, and rising bubbles" width="100%" />
+  <img src="./assets/banner.svg" alt="w0x7y in large type over a strip of Rime colorscheme colors, with the tagline self-taught full-stack developer, israel" width="100%" />
 </p>
 
 # Hi, I'm Idan
