@@ -27,5 +27,6 @@
 - Website: [w0x7y.dev](https://w0x7y.dev)
 - Email: [idangilb@gmail.com](mailto:idangilb@gmail.com)
 
-## Best Config In The world
+## Best config in the world
+
 - [w0x7y.dots](https://github.com/w0x7y/w0x7y.dots)
