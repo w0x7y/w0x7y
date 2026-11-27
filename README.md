@@ -1,10 +1,6 @@
 <p align="center">
-  <img src="./assets/banner.svg" alt="w0x7y in large type over a strip of Rime colorscheme colors, with the tagline self-taught full-stack developer, israel" width="100%" />
+  <img src="./assets/banner.svg" alt="Hi, I'm Idan. Self-taught full-stack developer, israel, above a band of Rime colorscheme colors" width="100%" />
 </p>
-
-# Hi, I'm Idan
-
-I'm a <!--AGE_START-->16<!--AGE_END-->yo student and full-stack developer from Israel
 
 ## Currently
 
